@@ -1,0 +1,2 @@
+# CodeClauseInternship_MyDigitalPresence
+Personal portfolio website built during CodeClause Web Development Internship
